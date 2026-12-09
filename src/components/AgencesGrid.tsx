@@ -43,7 +43,7 @@ export default function AgencesGrid() {
             </div>
             <div className="flex flex-1 flex-col px-4 pt-3 pb-4">
               <span className="mb-1 font-semibold">{a.name}</span>
-              <span className="text-sm leading-snug text-[#c9cde8]">{t(`agencesGrid.promesses.${a.key}`)}</span>
+              <span className="text-sm leading-snug text-[#c9cde8]">{t(`carousel.descriptions.${a.key}`)}</span>
               <span className="mt-auto pt-3 text-xs text-[#7f8cff]">{t("agencesGrid.voir")} ↗</span>
             </div>
           </a>
