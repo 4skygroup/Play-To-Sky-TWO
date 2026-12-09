@@ -1,5 +1,5 @@
 import Hero from "../components/Hero.tsx";
-import Carousel from "../components/Carousel.tsx";
+import AgencesGrid from "../components/AgencesGrid.tsx";
 import FeatureList from "../components/feature/FeatureList.tsx";
 import TestimonialList from "../components/commentaire/CommentaireList.tsx";
 import SliderInfini, { type Logo } from "../components/SliderInfini.tsx";
@@ -40,7 +40,7 @@ export default function Home() {
       <Hero />
       <SliderInfini logos={partenaires} />
       <SectionTop title="home.titles.agency" />
-      <Carousel />
+      <AgencesGrid />
       <FeatureList />
       <TestimonialList />
       <SectionTop title="home.titles.leaders" />

@@ -619,5 +619,22 @@
     "title": "Page introuvable",
     "text": "Cette page n'existe pas ou a été déplacée.",
     "cta": "Retour à l'accueil"
+  },
+  "agencesGrid": {
+    "voir": "Voir des exemples",
+    "promesses": {
+      "visuance": "Votre site internet, prêt en 2 semaines",
+      "pulse-x": "Vos réseaux sociaux gérés pour vous",
+      "seofy": "Être trouvé sur Google",
+      "snackly": "Des vidéos qui donnent envie",
+      "cybersky": "Votre informatique sécurisée et entretenue",
+      "drox360": "Une image de marque qui vous ressemble",
+      "pulse-x-management": "Des créateurs de contenu qui parlent de vous"
+    },
+    "orienter": {
+      "titre": "Vous ne savez pas par où commencer ?",
+      "texte": "On écoute votre besoin et on vous oriente vers la bonne équipe.",
+      "bouton": "Me faire rappeler"
+    }
   }
 }
