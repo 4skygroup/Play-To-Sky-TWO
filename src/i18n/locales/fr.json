@@ -619,5 +619,13 @@
     "title": "Page introuvable",
     "text": "Cette page n'existe pas ou a été déplacée.",
     "cta": "Retour à l'accueil"
+  },
+  "agencesGrid": {
+    "voir": "Voir des exemples",
+    "orienter": {
+      "titre": "Vous ne savez pas par où commencer ?",
+      "texte": "On écoute votre besoin et on vous oriente vers la bonne équipe.",
+      "bouton": "Me faire rappeler"
+    }
   }
 }
