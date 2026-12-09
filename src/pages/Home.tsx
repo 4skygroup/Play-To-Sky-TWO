@@ -39,7 +39,6 @@ export default function Home() {
 
       <Hero />
       <SliderInfini logos={partenaires} />
-      <SectionTop title="home.titles.agency" />
       <AgencesGrid />
       <FeatureList />
       <TestimonialList />
