@@ -17,13 +17,13 @@ const agences: Agence[] = [
 ];
 
 const carte =
-  "group relative flex w-full flex-col items-center justify-center rounded-2xl border border-[#1c2257] bg-[#0d0f1f] px-6 py-8 text-center transition-colors hover:border-[#5B2BC9] sm:w-[330px]";
+  "group relative flex w-full flex-col items-center justify-center rounded-2xl border border-[#1c2257] bg-[#0d0f1f] px-6 py-8 text-center transition-colors hover:border-[#2f43c9] sm:w-[330px]";
 
 export default function AgencesGrid() {
   const { t } = useTranslation();
 
   return (
-    <section className="bg-[#0b0b0e] px-4 pb-20">
+    <section className="bg-black px-4 pb-20">
       <div className="relative mx-auto max-w-[1400px] overflow-hidden rounded-t-[48px]">
         {/* Arc en dégradé (couleurs du groupe) */}
         <div
@@ -31,7 +31,7 @@ export default function AgencesGrid() {
           className="absolute inset-x-0 top-0 h-[420px]"
           style={{
             background:
-              "radial-gradient(130% 100% at 50% 100%, #0b0b0e 40%, #020B6A 60%, #5B2BC9 82%, #F26B2A 100%)",
+              "radial-gradient(130% 100% at 50% 100%, #000000 40%, #01074A 68%, #020B6A 100%)",
           }}
         />
         <div className="relative z-10 px-4 pt-24 pb-10 md:pt-28">
